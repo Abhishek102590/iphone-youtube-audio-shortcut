@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: youtube-audio-shortcut-api
+    runtime: docker
+    dockerfilePath: ./server/Dockerfile
+    dockerContext: ./server
+    plan: free
+    healthCheckPath: /health
