@@ -104,6 +104,12 @@ Once created on your iPhone, tap **Share → Copy iCloud Link** to share your 1-
 
 ---
 
+## Disclaimer
+
+This project is intended strictly for **personal, educational, and non-infringing use** (such as downloading royalty-free background music, Creative Commons audio, public domain material, or your own uploaded content). Users are solely responsible for complying with applicable copyright laws and YouTube's Terms of Service.
+
+---
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
